@@ -1,5 +1,3 @@
-# Spoolman Integration
-
 - FlashForgeUI supports integration with [Spoolman](https://github.com/Donkie/Spoolman), automatically deducting usage when prints complete<br>
 - Simply set the desired spool before starting a print, and it will be remembered for the next time.<br>
 - The active spool can be adjusted at any time, if you accidentally started a print with the wrong spool selected, you can change it during the print without issue
