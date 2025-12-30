@@ -26,3 +26,17 @@ Press `CTRL+P` to bring up the shortcut editor, or access it from the drop-down 
 
 Configure your shortcuts, and press `Apply Changes` to save<br>
 <img width="890" height="956" alt="image" src="https://github.com/user-attachments/assets/7d1a7369-87f2-4027-9928-e85471251bed" />
+
+## Under construction 
+
+<img width="971" height="895" alt="image" src="https://github.com/user-attachments/assets/bc2b99c0-9cc6-41ea-b683-670e179c686c" />
+
+<img width="946" height="456" alt="image" src="https://github.com/user-attachments/assets/80c182c9-7574-409d-bdc4-9dc70ddcb1bd" />
+
+<img width="694" height="540" alt="image" src="https://github.com/user-attachments/assets/265ee652-1569-42e4-b9a2-eb8368b25d52" />
+
+<img width="951" height="511" alt="image" src="https://github.com/user-attachments/assets/aa1a5c0c-9c5d-4f9d-91c9-41bd9b7de5b3" />
+
+
+
+
