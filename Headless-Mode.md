@@ -6,7 +6,19 @@ For MacOS, the command structure starts with
 open "/Applications/FlashForgeUI.app/Contents/MacOS/FlashForgeUI"
 ```
 
-For Linux, (coming soon...)
+For Linux, the command depends on which package you installed.
+
+Installed from the `.deb` or `.rpm` — the installer puts `FlashForgeUI` on your `PATH`:
+```bash
+FlashForgeUI --headless
+```
+
+Running the AppImage — call it by path (make it executable once with `chmod +x` if you have not already):
+```bash
+./FlashForgeUI-*.AppImage --headless
+```
+
+Both accept the same flags as the Windows examples below.
 
 ## Starting Headless Mode
 
@@ -16,7 +28,11 @@ Launch FlashForgeUI with the `--headless` flag:
 FlashForgeUI.exe --enable-logging --headless
 ```
 
-The WebUI will be accessible at `http://localhost:3001` by default.
+The WebUI will be accessible at `http://localhost:3000` by default.
+
+## Auto-starting headless mode at login
+
+Headless mode has no **Start with system** toggle (that setting is part of the desktop app). To launch headless FlashForgeUI automatically at login, set up a systemd user service — see the headless section of [Auto Start](Auto-Start).
 
 ## Command-Line Arguments
 
