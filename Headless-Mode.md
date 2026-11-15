@@ -62,7 +62,7 @@ FlashForgeUI.exe --enable-logging --headless --all-saved-printers
 - Connects to specific printer(s) by IP address and type
 - Format: `--printers="<ip>:<type>[:<checkcode>[:<serial>]],..."`
 - Type: `new` (5M family), `legacy` (older models), or `creator-5` / `creator-5-pro`
-- Checkcode: Required for all modern types (8-digit code)
+- Checkcode: Required for all modern types. On the 5M family and the AD5X it has 8 characters, digits and the letters a–f (for example `3f9a0c1e`)
 - Serial: **Required for `creator-5` / `creator-5-pro`**, optional otherwise
 
 The Creator 5 series is HTTP-only — it runs no legacy TCP server — so those printers need the dedicated type token (the generic `new` token triggers a TCP probe they cannot answer) and their serial number, which cannot be recovered by probing.
